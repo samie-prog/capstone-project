@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Your Name | Portfolio</title>
+
+  <!-- THIS LINE CONNECTS HTML TO CSS -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- ===== NAVBAR ===== -->
+  <header class="navbar">
+    <a href="#home" class="logo">Your Name</a>
+    <nav>
+      <a href="#about">About</a>
+      <a href="#projects">Projects</a>
+      <a href="#todo">To-Do</a>
+      <a href="#contact">Contact</a>
+      <button id="themeBtn" aria-label="Toggle dark mode">Dark mode</button>
+    </nav>
+  </header>
+
+  <main>
+    <!-- ===== HOME / HERO ===== -->
+    <section id="home" class="hero">
+      <h1>Hi, I'm LILY.</h1>
+      <p>First-semester student learning to build things for the web.</p>
+      <a href="#projects" class="btn">See my work</a>
+    </section>
+
+    <!-- ===== ABOUT ===== -->
+    <section id="about">
+      <h2>About me</h2>
+      <p>
+        I am a first-year student studying cybersecurity at brown univeristy.
+        I am learning HTML, CSS and JavaScript, and this website is my
+        end-semester capstone project.
+      </p>
+      <p><strong>Skills:</strong> HTML, CSS, JavaScript, Git and GitHub</p>
+    </section>
+
+    <!-- ===== PROJECTS ===== -->
+    <section id="projects">
+      <h2>My projects</h2>
+      <div class="cards">
+        <article class="card">
+          <h3>Portfolio website</h3>
+          <p>This page, built with HTML, CSS and JavaScript.</p>
+        </article>
+        <article class="card">
+          <h3>To-do list</h3>
+          <p>A task list that saves your tasks in the browser. Try it below.</p>
+        </article>
+        <article class="card">
+          <h3>Your next project</h3>
+          <p>Add a short description of something else you have made.</p>
+        </article>
+      </div>
+    </section>
+
+    <!-- ===== TO-DO APP ===== -->
+    <section id="todo">
+      <h2>To-do list</h2>
+      <div class="todo-box">
+        <div class="todo-input">
+          <input type="text" id="taskInput" placeholder="Add a new task">
+          <button id="addBtn" class="btn">Add task</button>
+        </div>
+        <ul id="taskList"></ul>
+        <p id="taskCount"></p>
+      </div>
+    </section>
+
+    <!-- ===== CONTACT FORM ===== -->
+    <section id="contact">
+      <h2>Contact me</h2>
+      <form id="contactForm" novalidate>
+        <label for="name">Name</label>
+        <input type="text" id="name">
+
+        <label for="email">Email</label>
+        <input type="email" id="email">
+
+        <label for="message">Message</label>
+        <textarea id="message" rows="4"></textarea>
+
+        <p id="formMsg"></p>
+        <button type="submit" class="btn">Send message</button>
+      </form>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; 2026 Your Name. Built for the Web Development capstone.</p>
+  </footer>
+
+  <!-- THIS LINE CONNECTS HTML TO JAVASCRIPT -->
+  <script src="script.js"></script>
+</body>
+</html>
