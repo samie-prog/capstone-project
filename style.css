@@ -1,0 +1,231 @@
+/* ===== COLORS (CSS variables) ===== */
+:root {
+  --bg: #f7f5f0;
+  --text: #1d2433;
+  --accent: #2b5fd9;
+  --card: #ffffff;
+  --border: #d9d6cc;
+}
+
+/* Dark mode: JavaScript adds the class "dark" to <body> */
+body.dark {
+  --bg: #141824;
+  --text: #eceff6;
+  --accent: #7ea2ff;
+  --card: #1e2436;
+  --border: #323a52;
+}
+
+/* ===== BASIC RESET ===== */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: Georgia, "Times New Roman", serif;
+  background: var(--bg);
+  color: var(--text);
+  line-height: 1.6;
+}
+
+/* ===== NAVBAR ===== */
+.navbar {
+  position: sticky;
+  top: 0;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 10px;
+  padding: 14px 6%;
+  background: var(--bg);
+  border-bottom: 1px solid var(--border);
+}
+
+.logo {
+  font-size: 1.2rem;
+  font-weight: bold;
+}
+
+.navbar a {
+  color: var(--text);
+  text-decoration: none;
+  margin-right: 16px;
+}
+
+.navbar a:hover {
+  color: var(--accent);
+}
+
+#themeBtn {
+  padding: 6px 12px;
+  border: 1px solid var(--border);
+  background: var(--card);
+  color: var(--text);
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+/* ===== SECTIONS ===== */
+section {
+  padding: 70px 6%;
+  max-width: 900px;
+  margin: 0 auto;
+}
+
+h2 {
+  font-size: 1.8rem;
+  margin-bottom: 16px;
+}
+
+.hero {
+  padding-top: 110px;
+  padding-bottom: 110px;
+}
+
+.hero h1 {
+  font-size: 3rem;
+  line-height: 1.15;
+  margin-bottom: 12px;
+}
+
+.hero p {
+  font-size: 1.2rem;
+  margin-bottom: 24px;
+}
+
+/* ===== BUTTONS ===== */
+.btn {
+  display: inline-block;
+  padding: 10px 20px;
+  background: var(--accent);
+  color: #fff;
+  border: none;
+  border-radius: 6px;
+  font-size: 1rem;
+  text-decoration: none;
+  cursor: pointer;
+}
+
+.btn:hover {
+  opacity: 0.88;
+}
+
+/* ===== PROJECT CARDS ===== */
+.cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+  gap: 20px;
+}
+
+.card {
+  background: var(--card);
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  padding: 20px;
+}
+
+.card h3 {
+  margin-bottom: 8px;
+}
+
+/* ===== TO-DO ===== */
+.todo-box {
+  background: var(--card);
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  padding: 20px;
+}
+
+.todo-input {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 16px;
+}
+
+input,
+textarea {
+  width: 100%;
+  padding: 10px;
+  border: 1px solid var(--border);
+  border-radius: 6px;
+  background: var(--bg);
+  color: var(--text);
+  font-family: inherit;
+  font-size: 1rem;
+}
+
+#taskList {
+  list-style: none;
+}
+
+#taskList li {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 10px 0;
+  border-bottom: 1px solid var(--border);
+}
+
+#taskList li span {
+  cursor: pointer;
+}
+
+/* Class added by JavaScript when a task is marked done */
+#taskList li.done span {
+  text-decoration: line-through;
+  opacity: 0.55;
+}
+
+#taskList button {
+  background: none;
+  border: none;
+  color: #c0392b;
+  cursor: pointer;
+  font-size: 1rem;
+}
+
+#taskCount {
+  margin-top: 12px;
+  font-size: 0.9rem;
+}
+
+/* ===== CONTACT FORM ===== */
+form label {
+  display: block;
+  margin: 14px 0 6px;
+}
+
+#formMsg {
+  margin: 12px 0;
+  min-height: 1.5em;
+}
+
+#formMsg.error {
+  color: #c0392b;
+}
+
+#formMsg.success {
+  color: #1e8449;
+}
+
+/* ===== FOOTER ===== */
+footer {
+  text-align: center;
+  padding: 30px;
+  border-top: 1px solid var(--border);
+  font-size: 0.9rem;
+}
+
+/* ===== MOBILE ===== */
+@media (max-width: 600px) {
+  .hero h1 {
+    font-size: 2.2rem;
+  }
+}
